@@ -12,8 +12,7 @@ To install libx11-guitest-perl from synaptic package manager
 Or run the script on the terminal run as sudo apt-get install libx11-guitest-perl
 
 **2.Enable SHMConfig**
-Open /etc/X11/xorg.conf.d/50-synaptics.conf with your favorite text editor and edit it
-to enable SHMConfig
+Open /etc/X11/xorg.conf.d/50-synaptics.conf with your favorite text editor and edit it to enable SHMConfig
 ------------------------------------------------------------------------
 Section "InputDevice"
 # ....
@@ -26,7 +25,7 @@ That's it for preparation.
 Next, you type "perl xSwipe.pl" on terminal and run.
 However, you should set "eventKey.cfg" into the same directory.
 
-You can use "swipe" with 3 or 4 fingers, and "swipe" can call an event
+You can use "swipe" with 3 or 4 fingers, and "swipe" can call an event.
 
 Default is the setting for gnome-shell.
 
