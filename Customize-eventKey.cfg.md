@@ -1,6 +1,20 @@
 You can customize gesture by editing eventKey.cfg. 
-xSwipe use "sendkey" in X11::GUITest when you swipe touchpad. 
+xSwipe use "Sendkey" in X11::GUITest when you swipe touchpad. 
+http://search.cpan.org/~ctrondlp/X11-GUITest-0.25/GUITest.pm
 
+
+**Please edit KEYS in double quotation mark.** 
+  ex) "**%({RIG})**"
+
+    	finger3=>{
+    		right	=>  "%({RIG})",     # alt +  right 
+    		left    =>  "%({LEF})",     # alt +  left 
+    		down    =>  "^(%({DOW}))",  # ctrl + alt +  down 
+    		up      =>  "^(%({UP}))",   # ctrl + alt +  up
+    	},
+
+
+--------------------
 # SendKeys KEYS
 Sends keystrokes to the window that has the input focus.
 
