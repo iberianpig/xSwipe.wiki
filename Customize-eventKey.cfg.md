@@ -1,7 +1,6 @@
-You can customize gesture by editing eventKey.cfg. 
-xSwipe use "Sendkey" in X11::GUITest when you swipe touchpad. 
+You can customize gesture by editing eventKey.cfg.
+xSwipe use "PressKey"and "ReleaseKey" in X11::GUITest when you swipe touchpad.
 http://search.cpan.org/~ctrondlp/X11-GUITest-0.25/GUITest.pm
-
 
 **Please edit KEYS in double quotation mark.** 
   ex) "LAL/RIG"  # Press KEYS, "ALT_L" and "Right" at a time. 
