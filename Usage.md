@@ -1,7 +1,5 @@
 This script says how to use xSwipe.pl.
 
-This script make your linux PC able to recognize swipes like a macbook.
-
 Before running the script, you must first do some preparations.
 
 **1.Install X11::GUITest**
@@ -23,18 +21,16 @@ That's it for preparation.
 Next, you type <pre><code>perl xSwipe.pl</code></pre> on terminal and run.
 However, you should set "eventKey.cfg" into the same directory.
 
-You can use "swipe" with 3 or 4 fingers, and "swipe" can call an event.
+You can use "swipe" with 3 or 4 fingers, and "swipe" can call an evcent.
 
-Default is the setting for gnome-shell.
+* back/forward on browser
+* move Workspaces
+* move a window
+* open Launcher
+* open a Terminal
+* close a window
 
-
-3-fingers swipe
-・Left/Right=back/forward on browser
-・Up/Down＝Move workspaces
-4-fingers swipe
-・Left/Right/Up/Down=Super(WinKey)
-
-You can change the settings for swipe with eventKey.
+You can change the settings for swipe with eventKey.cfg
 
 Please let me know if you have any questions about this program.
 
