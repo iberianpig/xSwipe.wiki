@@ -1,80 +1,76 @@
-This script says how to use xSwipe.pl.
-
 Before running the script, you must first do some preparations.
 
-**1.Install X11::GUITest**
-To install libx11-guitest-perl from synaptic package manager
-Or run the script on the terminal run as <pre><code>sudo apt-get install libx11-guitest-perl</code></pre>
+  1. Download xSwipe  
+  2. Install X11::GUITest  
+  3. Enable SHMConfig  
 
-**2.Enable SHMConfig**
+### 1. Download xSwipe
+Type below code, download xSwipe from github  
+
+    $ cd ~
+    $ wget https://github.com/iberianpig/xSwipe/archive/master.zip
+    $ unzip master.zip
+
+### 2. Install X11::GUITest
+
+To install libx11-guitest-perl from synaptic package manager  
+Or run the script on the terminal run as 
+
+    $ sudo apt-get install libx11-guitest-perl
+
+### 3. Enable SHMConfig
+
 Open /etc/X11/xorg.conf.d/50-synaptics.conf with your favorite text editor and edit it to enable SHMConfig
-<pre><code>
-------------------------------------------------------------------------
-Section "InputDevice"
-#....
-Option "SHMConfig" "on"
-------------------------------------------------------------------------
-</code></pre>
+
+    $ sudo gedit /etc/X11/xorg.conf.d/50-synaptics.conf
+
+NOTE:You will need to create the /etc/X11/xorg.conf.d/ directory and create 50-synaptics.conf if it doesn't exist yet.   
+     `$ sudo mkdir /etc/X11/xorg.conf.d/`
+
+##### /etc/X11/xorg.conf.d/50-synaptics.conf
+
+    Section "InputClass"
+    Identifier "evdev touchpad catchall"
+    Driver "synaptics"
+    MatchDevicePath "/dev/input/event*"
+    MatchIsTouchpad "on"
+    Option "Protocol" "event"
+    Option "SHMConfig" "on"
+    EndSection
+
+To reflect SHMConfig, restart your session. 
+
 That's it for preparation.
 
-**3.Run xSwipe**
-Next, you type <pre><code>perl xSwipe.pl</code></pre> on terminal and run.
-However, you should set "eventKey.cfg" into the same directory.
+## Run xSwipe
 
-You can use "swipe" with 3 or 4 fingers, and "swipe" can call an evcent.
+To run xSwipe, type below code on terminal.  
 
-* back/forward on browser
-* move Workspaces
-* move a window
-* open Launcher
-* open a Terminal
+    $ perl ~/xSwipe-master/xSwipe.pl
+
+**Note:You should run xSwipe.pl in same directory as "eventKey.cfg" .**
+
+You can use "swipe" with 3 or 4 fingers, they can call an event.  
+Additionally, some gestures are avilable. 
+- *edge-swipe* : swipe with 2 fingers from outside edge.
+- *long-press* : hold pressure for 0.5 seconds with 3 or 4 fingers.
+
+### Option
++   `-d RATE` :  
+      *RATE* is sensitivity to swipe.Default value is 1.  
+      Shorten swipe-length by half (e.g.,`$ perl xSwipe.pl -d 0.5`)
++   `-n` :  
+      Natural scroll like Macbook, use "/nScroll/eventKey.cfg".
+
+## Customize 
+You can customize the settings for gestues to edit eventKey.cfg.  
+Please check this article, ["How to customize gesture"](https://github.com/iberianpig/xSwipe/wiki/Customize-eventKey.cfg).
+
+* go back/forward on browser
+* move workspaces
+* ove a window
+* open launcher
+* open a terminal
 * close a window
 
-You can change the settings for swipe with eventKey.cfg
-
 Please let me know if you have any questions about this program.
-
----
-Japanese
-
-xSwipe.plの使い方を示しています.
-
-このスクリプトを使うことで、タッチパッドを備えたLinuxマシンは
-macbookのようにスワイプを使えるようになります。
-
-まず、スクリプトを動かす前に、いくつか準備があります。
-
-**１．X11::GUITestのインストール**
-　libx11-guitest-perlをsynapticパッケージマネージャからインストール
-　もしくはTerminal上で実行　sudo apt-get install libx11-guitest-perl
-
-**２．SHMConfigの有効化**
-/etc/X11/xorg.conf.d/50-synaptics.conf をお好みのテキストエディタで編集し、
-SHMConfigを有効にする
-
-<pre><code>
-------------------------------------------------------------------------
-Section "InputDevice"
-#....
-Option "SHMConfig" "on"
-------------------------------------------------------------------------
-</code></pre>
-これで準備は終わりです。
-
-**xSwipeの実行**
-次に端末上で"perl xSwipe.pl"と入力して実行します。
-同じディレクトリ内にeventKey.cfgがなければ動作しません。
-
-3本指、4本指でスワイプすることで、様々なイベントが実行できます。
-
-現在デフォルトの設定はgnome-shell用になっています。
-
-3本指スワイプ
-・左右＝ブラウザの戻る/進む
-・上下＝ワークスペースの移動
-4本指スワイプ
-・上下左右＝Super（WinKey）
-
-適宜eventKey.cfgを修正して使ってください
-
-何か質問があればご連絡ください。
