@@ -15,7 +15,13 @@ http://search.cpan.org/~ctrondlp/X11-GUITest-0.25/GUITest.pm
 
 --------------------
 # KEYS
+
 The following abbreviated key names are currently recognized within a brace set. If you don't see the desired key, you can still use the unabbreviated name for the key. If you are unsure of this name, utilize the xev (X event view) tool, press the key you want and look at the tools output for the name of that key. Names that are in the list below can be utilized regardless of case. Ones that aren't in this list are going to be case sensitive and also not abbreviated. For example, using 'xev' you will find that the name of the backspace key is BackSpace, so you could use {BackSpace} in place of {bac} if you really wanted to.
+
+## Update at 2014/07/13
+### NOTE: latest version of X11-GUITest after 0.27, down key alias is changed to "DOWN" From "DOW".
+(http://search.cpan.org/~ctrondlp/X11-GUITest-0.28/GUITest.pm)
+
 
         Name    Action
         -------------------
