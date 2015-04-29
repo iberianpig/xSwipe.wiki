@@ -22,7 +22,6 @@ The following abbreviated key names are currently recognized within a brace set.
 ### NOTE: latest version of X11-GUITest after 0.27, down key alias is changed to "DOWN" From "DOW".
 (http://search.cpan.org/~ctrondlp/X11-GUITest-0.28/GUITest.pm)
 
-
         Name    Action
         -------------------
         BAC     BackSpace
@@ -32,7 +31,8 @@ The following abbreviated key names are currently recognized within a brace set.
         CAN     Cancel
         CAP     Caps_Lock
         DEL     Delete
-        DOW     Down
+      + DOWN    Down
+      - DOW     Down
         END     End
         ENT     Return
         ESC     Escape
