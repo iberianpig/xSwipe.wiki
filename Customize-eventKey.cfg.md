@@ -20,7 +20,8 @@ The following abbreviated key names are currently recognized within a brace set.
 
 ## Update at 2014/07/13
 ### NOTE: latest version of X11-GUITest after 0.27, down key alias is changed to "DOWN" From "DOW".
-(http://search.cpan.org/~ctrondlp/X11-GUITest-0.28/GUITest.pm)
+(http://search.cpan.org/~ctrondlp/X11-GUITest-0.28/GUITest.pm)  
+Check version with `apt list --installed | grep libx11-guitest-perl`
 
         Name    Action
         -------------------
