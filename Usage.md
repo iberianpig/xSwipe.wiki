@@ -17,7 +17,6 @@ To install libx11-guitest-perl from synaptic package manager
 Or run the script on the terminal run as 
 
     $ sudo apt-get install libx11-guitest-perl
-
 ### 3. Enable SHMConfig
 
 Open /etc/X11/xorg.conf.d/50-synaptics.conf with your favorite text editor and edit it to enable SHMConfig
@@ -44,8 +43,9 @@ That's it for preparation.
 
 ## Run xSwipe
 
-To run xSwipe, type below code on terminal.  
+To run xSwipe, install libsmart and type below code on terminal.  
 
+    $ sudo apt-get install libsmart-comments-perl
     $ perl ~/xSwipe-master/xSwipe.pl
 
 **Note:You should run xSwipe.pl in same directory as "eventKey.cfg" .**
